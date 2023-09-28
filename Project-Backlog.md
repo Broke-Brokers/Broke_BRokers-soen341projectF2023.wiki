@@ -28,8 +28,8 @@ TASK ID | TASK NAME | SPRINT # | SPRINT WEEK | DEPENDENCY | START | FINISH | STO
 15 | Write   user story #4: System Administrator | 1 | 3 |   | 2023-09-14 | 2023-09-29 | No | High |   | 4
 28 | User   story #5 - Virtual visit + décor api | 2 | 2 |   | 2023-09-29 | 2023-10-27 | 5 | Low |   | 2
 29 | User   story #6 - Distance to interest calculator | 2 | 2 |   | 2023-09-29 | 2023-10-27 | 6 | Low |   | 2
-10 | Sprint   #2 backlog | 1 | 1 |   | 2023-09-14 | 2023-09-29 | No | High |   | 4
-11 | Sprint   #2 Task Breakdown | 1 | 2 | task   10 | 2023-09-14 | 2023-09-29 | No | Medium |   | 3
+20 | Sprint   2 Task breakdown | 2 | 1 | Task   12 and 13 (User stories) | 2023-09-29 | 2023-10-27 |   | High |   | 3
+21 | Sprint   2 backlog | 2 | 1 |   | 2023-09-29 | 2023-10-27 |   | High |   | 3
 16 | Contribution   logs | 1 | 3 |   | 2023-09-14 | 2023-09-29 | No | Low |   | 3
 17 | End   of sprint 1 : review of github organisation | 1 | 3 | Task   5 to 16 | 2023-09-14 | 2023-09-29 | No | Medium | Complete | 0
 18 | sprint#1   meeting minutes | 1 | 3 |   | 2023-09-14 | 2023-09-29 | No | Medium |   | 4
@@ -43,8 +43,7 @@ TASK ID | TASK NAME | SPRINT # | SPRINT WEEK | DEPENDENCY | START | FINISH | STO
 TASK ID | TASK NAME | SPRINT # | SPRINT WEEK | DEPENDENCY | START | FINISH | STORY | PRIORITY | STATUS | STORY POINTS
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
   | Sprint   2 Start : User stories #1 -2 - 6 | Sprint   2 |   |   |   |   |   |   |   |  
-20 | Sprint   2 Task breakdown | 2 | 1 | Task   12 and 13 (User stories) | 2023-09-29 | 2023-10-27 |   | High |   | 3
-21 | Sprint   2 backlog | 2 | 1 |   | 2023-09-29 | 2023-10-27 |   | High |   | 3
+
 22 | Web   app mockup | 2 | 1 |   | 2023-09-29 | 2023-10-27 |   | High |   | 1
 23 | Property   databases to search from created and populated | 2 | 1 | Task   12 | 2023-09-29 | 2023-10-27 | 1 | Medium |   | 2
 24 | Broker's   database created and populated | 2 | 1 |   | 2023-09-29 | 2023-10-27 | 3 | Medium |   | 2
