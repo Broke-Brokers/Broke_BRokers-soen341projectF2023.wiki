@@ -3,7 +3,7 @@
 
 # Project approach  - Agile Scrum framework
 
- [PROJECT BACKLOG](https://github.com/isaisa002/BrokeBrokers-SOEN341-ProjectF2023/wiki/Project-Backlog) 
+ [PROJECT BACKLOG](https://github.com/Broke-Brokers/soen341_fproject2023.wiki/Project Backlog) 
 
 * There will be 4 iterations in 4 sprints to complete the project. 
 
