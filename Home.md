@@ -9,6 +9,48 @@ Plan-Based methodology emphasizes detailed planning at the project's commencemen
 
 Agile is a fluid and iterative method of managing projects and creating software. Throughout the course of the project, it places a focus on teamwork, customer input, and the capacity to adjust to changing requirements. Agile divides the project into smaller segments known as "iterations" or "sprints" as opposed to a strict, linear plan. In these iterations, teams focus on smaller areas of the project, which makes it simpler to adjust to shifting priorities or client demands. One of the most widely used Agile approaches is scrum. It offers teams a well-organized framework for working within the Agile principles. A project is broken into time-boxed iterations known as "sprints," which typically run 2-4 weeks. The Product Owner, who is in charge of outlining and prioritizing requirements, the Scrum Master, who oversees the Scrum process, and the Development Team, who is in charge of creating the product, are the three main positions in Scrum. Agile/Scrum is well-suited for real estate web applications due to the industry's changing nature, complex requirements, and the need for collaboration and user feedback. Consider adopting Agile/Scrum practices to increase the likelihood of project success.
 
+[Project Approach and Technology Framework]
+
+1. Project Approach and Technologies - Agile Approach:
+The Agile methodology has been chosen for our project owing to its iterative and incremental nature which allows for greater flexibility and adaptability in the development process.
+Key elements of our Agile approach include:
+
+- Sprint Planning: Establishing goals, priorities, and deliverables for each sprint.
+- Daily Stand-ups: Brief meetings to discuss progress, plans, and any impediments.
+- Sprint Reviews: Evaluating the work completed and collecting feedback.
+- Sprint Retrospectives:Reflecting on the process to identify areas for improvement.
+
+Our Agile approach will be facilitated through the use of tools such as Jira for project management and Scrum boards, and Slack for team communication.
+
+Alternative Methodologie:
+Waterfall: A sequential design process often used in software development where progress is seen as flowing steadily downwards through several phases.
+
+
+Extreme Programming (XP): is where developers and users come together to craft better software. It emphasizes understanding user needs, and continuous improvement, taking a disciplined yet adaptable approach similar to Agile, but with a bit more structure to ensure smooth progress.
+
+
+ 2. Project Approach and Technologies - Technology Stack:
+Our project's technology stack comprises a blend of robust and modern technologies that facilitate efficient development and scalable solutions. The stack includes:
+
+| is for alternative methods
+
+- Frontend: React.js for building interactive user interfaces. | Angular | Vue.js
+- Backend: Node.js and Express.js for server-side operations. | Django |Ruby
+- Database: MongoDB for data storage and retrieval. | MySQL |
+
+- Version Control: Git and GitHub for collaborative coding and version tracking.| Bitbucket
+
+3. Project Approach and Technologies - Technology Stack Rationale:
+The selection of our technology stack is based on a balance of performance, community support, and familiarity among team members. 
+
+- React.js provides a rich library for building dynamic and responsive UI, backed by a strong community and a wealth of resources.
+- Node.js offers a fast, scalable, and efficient backend solution, aligning with our project's needs for real-time updates and seamless data flow.
+- MongoDB is chosen for its flexibility, performance, and ease of scaling as our data needs grow.
+- Git and GitHub are integral for version control, enabling collaborative coding while tracking changes and managing the codebase efficiently.
+
+Each technology was chosen after careful consideration of the project's requirements, the team's expertise, and the long-term maintainability of the project.
+
+
 
  [PROJECT BACKLOG](https://github.com/Broke-Brokers/soen341_fproject2023/wiki/Project-Backlog) 
 
