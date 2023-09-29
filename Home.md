@@ -72,6 +72,7 @@ Oct 27th 2023 | END OF SPRINT |   |  
 * ENDS : November 26th 2023
 * Duration: 2 Week
 # Project technologies - Technology stack
+[Project approach and technology pdf](https://github.com/Broke-Brokers/soen341_fproject2023/blob/main/Project%20Approach%20and%20Technology%20Framework.pdf)
 ## Project Technology - stack rationale
 
 # Additional team rules
