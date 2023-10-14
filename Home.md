@@ -133,5 +133,7 @@ Oct 27th 2023 | END OF SPRINT |   |  
 1. Enforce a code review process ensuring code quality and consistency
 2. Prioritize short and simple code by avoiding repetition
 
+## Naming convention
+1. New branches will follow the rule : functionalityOrComponent_nameOfCollaborator
 
 
