@@ -76,19 +76,7 @@ TASK ID | TASK NAME | SPRINT # | SPRINT WEEK | DEPENDENCY | START | FINISH | STO
 ***
 
 ## Sprint #3
-TASK ID | TASK NAME | SPRINT # | SPRINT WEEK | DEPENDENCY | START | FINISH | STORY | PRIORITY | STATUS | STORY POINTS
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-47 | Sprint   3 Start  | Sprint   3 |   |   |   |   |   |   |   |  
-48 | Sprint   3 Task breakdown | 3 |   |   | 2023-10-27 | 2023-11-10 |   | High |   |  
-49 | Sprint   3 backlog | 3 |   |   | 2023-10-27 | 2023-11-10 |   | High |   |  
-56 | Final test of features | 3 |   | Task 50 and 53 | 2023-10-27 | 2023-11-10 |   | Medium |   |  
-57 | Contribution logs | 3 |   |   | 2023-10-27 | 2023-11-10 |   | High |   |  
-58 | End of sprint 3 : review of   github organisation | 3 |   |   | 2023-10-27 | 2023-11-10 |   | Low |   |  
-59 | sprint#3 meeting minutes | 3 |   |   | 2023-10-27 | 2023-11-10 |   | High |   |  
-60 | Review and add new information   to wiki | 3 |   |   | 2023-10-27 | 2023-11-10 |   | Low |   |  
-61 | Review and add new information   to README | 3 |   |   | 2023-10-27 | 2023-11-10 |   | Low |   |  
-62 | End of sprint meeting | 3 |   |   | 2023-10-27 | 2023-11-10 |   | High |   |  
-
+[sprint 3 backlog here](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/blob/main-branch/SPRINT3/BrokeBrokers_Sprint3Backlog.xlsx)
 ***
 ## Sprint #4
 TASK ID | TASK NAME | SPRINT # | SPRINT WEEK | DEPENDENCY | START | FINISH | STORY | PRIORITY | STATUS | STORY POINTS
