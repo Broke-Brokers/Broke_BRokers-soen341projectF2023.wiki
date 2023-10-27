@@ -76,7 +76,7 @@ TASK ID | TASK NAME | SPRINT # | SPRINT WEEK | DEPENDENCY | START | FINISH | STO
 ***
 
 ## Sprint #3
-[sprint 3 backlog here](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/blob/main-branch/SPRINT3/BrokeBrokers_Sprint3Backlog.xlsx)
+[sprint 3 backlog here](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/wiki/Sprint-3-backlog)
 ***
 ## Sprint #4
 TASK ID | TASK NAME | SPRINT # | SPRINT WEEK | DEPENDENCY | START | FINISH | STORY | PRIORITY | STATUS | STORY POINTS
