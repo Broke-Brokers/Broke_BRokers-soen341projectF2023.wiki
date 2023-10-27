@@ -1,7 +1,7 @@
 # SPRINT 3 BACKLOG
 
-### 1.4 Homebuyer Search for brokers
-
+### 1.4 Homebuyer Search for Brokers
+### 2.4 Renter Search for Brokers
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -34,3 +34,66 @@ Issue #   from your repository. | From top user story | User story/Task title | 
 </body>
 
 </html>
+
+
+
+
+
+## 3.1 Brokers submit offer
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+Issue #   from your repository. | From top user story | User story/Task title | Story points associated to a   US/task | Due date | Dependencies | Task description | Priority (low, medium, high) | Risk (low, medium, high) | Responsible
+-- | -- | -- | -- | -- | -- | -- | -- | -- | --
+#143 | US-3 | US- 3.1 Brokers Submit Offers | 28 | 10/11/2023 |   | As a Broker, I want to submit offers on houses for sale so   that my client can buy the house if    their offer is accepted. | HIGH |   | Broke Brokers
+#144 | US- 3.1 | TASK - 3.1.1 Mockup for submit offer feature | 3 | 10/11/2023 |   | As a development team, I want to follow a mockup of the submit offer   feature so that I can follow the design choices made\ . | MEDIUM | low | Isabelle, Rebecca
+#145 | US- 3.1 | TASK - 3.1.2 Brokers navigation Bar | 3 | 10/11/2023 | 3.1.1 | As a broker I want to see the right navigations buttons so I can perform   my tasks on the website. | MEDIUM | medium | Junior
+#146 | US- 3.1 | TASK - 3.1.3 Make an Offer on this house button in property page | 2 | 10/11/2023 | 3.1.1 | As a broker I want to click on a button on the property page so that I   can make an offer on this property on behalf of my clients | HIGH | low | Dominique
+#147 | US- 3.1 | TASK - 3.1.4 Offer on property form | 5 | 10/11/2023 | 3.1.1 , 3.1.3 | As a broker, I want to fill a form    so that I can make an offer on a house on behalf of my client . | HIGH | medium | Junior
+#148 | US- 3.1 | TASK - 3.1.5 Make offer on house confirmation emails | 4 | 10/11/2023 | 3.1.2 | As a broker, I want to send a confirmation email to my client once I   filled the make an offer on a house form so that my client knows it's been   done and what info were in the offer . | LOW | medium | Isabelle
+#149 | US- 3.1 | TASK - 3.1.6 Update "offer sent" section of broker   "offer" page | 5 | 10/11/2023 | 3.1.3 | As a broker, I want the "offer sent" section of my   "offer" page to update so that I can see a list of the offers I   sent . | MEDIUM | high | Taylor
+#160 | US- 3.1 | TASK - 3.1.7 All database links done for 3.1 | 6 | 10/11/2023 | 3.1.4,3.1.6 | As a development team I want to link all the database requests of   frontent to backend so the proper information is retrieved. | MEDIUM | high | Rebecca
+
+
+
+</body>
+
+</html>
+
+## 3.5 Offer Management
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+#142 | US-3 | US- 3.5 Offer Management | 33 | 10/11/2023 |   |   |   |   |  
+-- | -- | -- | -- | -- | -- | -- | -- | -- | --
+#150 | US- 3.5 | TASK - 3.5.1 Mockup for Offer Management | 3 | 10/11/2023 |   | As a development team, I want to follow a mockup of the manage offer   feature so that I can follow the design choices made\ . | MEDIUM | low | Isabelle, Rebecca
+#151 | US- 3.5 | TASK - 3.5.2  Add new offer   notification button ton navigation bar | 3 | 10/11/2023 | 3.1.2, 3.1.1 | As a broker, I want a red circle over the offer page navigation bar   button so that I can see that I have unseen offers | LOW | high | Junior
+#152 | US- 3.5 | TASK - 3.5.3 Create Broker- offers.js page and route from App.js | 1 | 10/11/2023 |   | As a development team, I want to have a Brokers-offer.js page created to   a so that I can add components to it . | HIGH | medium | Dominique
+#153 | US- 3.5 | TASK - 3.5.4 Broker-offers page "offer received" section | 5 | 10/11/2023 | 3.5.3,3.1.2 | As a broker I want to see a section of all the offers I received in my   offer page so that I accept,reject or negociate the offer. | HIGH | medium | Taylor
+#154 | US- 3.5 | TASK - 3.5.5 Broker-offers page "offer sent" section | 5 | 10/11/2023 | 3.5.3,3.1,2 | As a broker I want to see a section of all the offers I sent in my offer   page so that I can keep track of these offers. | HIGH | medium | Taylor
+#155 | US- 3.5 | TASK - 3.5.6 Broker-offers page "past received" and "past   sent" sections | 4 | 10/11/2023 | 3.5.3,3.1.2 | As a broker I want to see sections of all my past received and past sent   offers in my offer page so that I can look back on them. | LOW | medium | Taylor
+#156 | US- 3.5 | TASK - 3.5.6 Emails  : email client   on offer received + automatic email after accept or rejet offer or   negociation | 6 | 10/11/2023 | 3.1.2,3.5.4,3.5.5 | As a broker, I want to send an automatic emails when I accept or reject   an offer received so that I can let the buyer know the clients decision and   let my clients know I let the buyer know of the decision | LOW | medium | Rebecca
+#160 | US- 3.5 | TASK - 3.5.7 All database links done for 3.5 | 6 | 10/11/2023 | 3.5.2,3.5.4,3.5.5,3.5.6 | As a development team I want to link all the database requests of   frontent to backend so the proper information is retrieved. | HIGH | high | Rebecca
+
+
+
+</body>
+
+</html>
+
