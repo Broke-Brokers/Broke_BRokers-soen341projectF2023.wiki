@@ -1,7 +1,7 @@
 # SPRINT 3 BACKLOG
 
-### 1.4 Homebuyer Search for Brokers
-### 2.4 Renter Search for Brokers
+## 1.4 Homebuyer Search for Brokers
+## 2.4 Renter Search for Brokers
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
