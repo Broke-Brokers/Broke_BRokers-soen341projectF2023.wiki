@@ -1,4 +1,4 @@
-#SPRINT 2
+# SPRINT 2
 ## Sprint backlog 3 has been created : 
 * https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/wiki/Sprint-3-backlog
 ## Continuous Integration pipeline :
