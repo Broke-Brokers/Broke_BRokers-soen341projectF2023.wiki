@@ -1,6 +1,6 @@
 [[Home]]
 
-[[Sprint 2]]
- - [[Contribution logs]]
+[[SPRINT 2](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/wiki/Sprint-%232)]
+ - [[Contribution logs](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/wiki/Contribution-logs-TEAM)]
 
-[[Sprint 3]]
+[[SPRINT 3](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/wiki/Sprint-3-backlog)]
