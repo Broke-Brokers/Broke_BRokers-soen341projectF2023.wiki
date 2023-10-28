@@ -15,10 +15,10 @@
 
 ## Contribution logs :
 
-### Rebecca https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/blob/main-branch/Sprint%20%232/Member's%20contribution/Sprint2_Rebecca_Elusme_contribution
-### Taylor Mervil: https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/blob/main-branch/Sprint%20%232/Member's%20contribution/Sprint2_Djimens_Taylor_Mervil_ContributionLog
-### Isabelle Charles : https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/blob/main-branch/Sprint%20%232/Member's%20contribution/Sprint2_IsabelleCharles_ContributionLog
-### Peumi Juniorhttps://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/blob/main-branch/Sprint%20%232/Member's%20contribution/Sprint2_PeumiJunior_ContributionLog
+### [Rebecca Elusme](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/blob/main-branch/Sprint%20%232/Member's%20contribution/Sprint2_Rebecca_Elusme_contribution) 
+### [Taylor Mervil](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/blob/main-branch/Sprint%20%232/Member's%20contribution/Sprint2_Djimens_Taylor_Mervil_ContributionLog)
+### 9Isabelle Charles](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/blob/main-branch/Sprint%20%232/Member's%20contribution/Sprint2_IsabelleCharles_ContributionLog)
+### [Peumi Junior](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/blob/main-branch/Sprint%20%232/Member's%20contribution/Sprint2_PeumiJunior_ContributionLog)
 ### Dominique Proulx : 
 
 * [Continuous Integration pipeline : setup + we had successful tests: ](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/actions/workflows/IntegrationTest_1.js.yml)
