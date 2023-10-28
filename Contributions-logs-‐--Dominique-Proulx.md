@@ -24,7 +24,8 @@ Ask team to familiarize themselves and update the tasks on where they are at , a
 When undertaking a component , we should copy/paste the breakdown and create new issues referenced in the user story issue.
 I have assigned milestones and sprints to the tasks
 
-4 hours
+time spent : 4 hours
+
 ---
 05-10-2023
 
@@ -42,3 +43,6 @@ I have assigned milestones and sprints to the tasks
 - My sql discussion
 - It was decided to make the property database first (priorities)
 
+time spent : 3 hours
+
+ ---
