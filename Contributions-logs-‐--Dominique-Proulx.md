@@ -1,3 +1,4 @@
+
 # Sprint 1
 
 [Sprint 1 contribution log ](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/blob/main-branch/Sprint%20%231/Member's%20contribution/Sprint1_DominiqueProulx_ContributionLog)
@@ -5,24 +6,21 @@
 # Sprint 2
 
 
-
-
-
-Dominique Proulx
 03-10-2023
-*****
 
-Task breakdown was transferred from tables and documents to organization project and separated in issues in the repo.
 
-TASK BREAKDOWN :User stories Homebuyer, Renter and Broker have been broken down into components.
-*  [US-1](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/24#issuecomment-1745741698)
-* [US-2](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/29#issuecomment-1746088240)
-* [US-3](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/34#issuecomment-1745935780)
-Added references to other issues.
+-Task breakdown was transferred from tables and documents to organization project and separated in issues in the repo.
 
-Ask team to familiarize themselves and update the tasks on where they are at , assign themselves. 
-When undertaking a component , we should copy/paste the breakdown and create new issues referenced in the user story issue.
-I have assigned milestones and sprints to the tasks
+-TASK BREAKDOWN :User stories Homebuyer, Renter and Broker have been broken down into components.
+   - [US-1](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/24#issuecomment-1745741698)
+   - [US-2](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/29#issuecomment-1746088240)
+   - [US-3](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/34#issuecomment-1745935780)
+
+- Added references to other issues.
+
+- Ask team to familiarize themselves and update the tasks on where they are at , assign themselves. 
+  * When undertaking a component , we should copy/paste the breakdown and create new issues referenced in the user story issue. + acceptance criteria
+- I have assigned milestones and sprints to the tasks
 
 time spent : 4 hours
 
