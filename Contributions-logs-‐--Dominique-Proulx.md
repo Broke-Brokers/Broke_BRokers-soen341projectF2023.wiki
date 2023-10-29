@@ -9,9 +9,9 @@
 03-10-2023
 
 
--Task breakdown was transferred from tables and documents to organization project and separated in issues in the repo.
+- Task breakdown was transferred from tables and documents to organization project and separated in issues in the repo.
 
--TASK BREAKDOWN :User stories Homebuyer, Renter and Broker have been broken down into components.
+- TASK BREAKDOWN :User stories Homebuyer, Renter and Broker have been broken down into components.
    - [US-1](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/24#issuecomment-1745741698)
    - [US-2](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/29#issuecomment-1746088240)
    - [US-3](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/34#issuecomment-1745935780)
@@ -47,36 +47,38 @@ time spent : 3 hours
 
 07-10-2023
 
-React training
-website hierarchy [issue #51](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/51#issuecomment-1756653144)
-[created and pushed the html structure to the main branch, with div ID's]  (https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/pull/94)
-Started property search page : page and route created  [issue #96 ](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/96)
+- React training
+- website hierarchy [issue #51](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/51#issuecomment-1756653144)
+- [created and pushed the html structure to the main branch, with div ID's]  (https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/pull/94)
+- Started property search page : page and route created  [issue #96 ](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/96)
+-  daily update to team
 
 time spent :  3:00 hours
 
 ---
 09-10-2023
 
-corrected  sprint #2 task breakdown for user stories #1 , #2 and #3 and created a referenced issue for the tasks for sprint #3
-
+- corrected  sprint #2 task breakdown for user stories #1 , #2 and #3 and created a referenced issue for the tasks for sprint #3
+-  daily update to team
 time spent :  1:00 hours
 
 ---
 10-10-2023
 
-Meeting with team about page hierarchy 
-change index.html for login.html
-Change homepage.html for index.html 
-new page hierarchy with the html page names posted to [issue #51](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/51)
-property page gallery training with react
+- Meeting with team about page hierarchy 
+- change index.html for login.html
+- Change homepage.html for index.html 
+- new page hierarchy with the html page names posted to [issue #51](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/51)
+- property page gallery training with react
+-  daily update to team
 
 time spent : 2 :00 hours
 
 ---
 11-10-2023
 
-reupload and fight with github to get the html structure back into the main branch after it was removed
-discussion with the team to try to get an answer on why it was removed? 
+- reupload and fight with github to get the html structure back into the main branch after it was removed
+- discussion with the team to try to get an answer on why it was removed? 
 
 time spent : 1:00
 
@@ -84,11 +86,11 @@ time spent : 1:00
 
 13-10-2023
 
-overview of where we are in the project. [Discussion 106](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/discussions/106)
-Remove all the html pages from public folder in main branch 
-Remove all the html pages from document branch
-contribution log updated
-daily update and communication with the team done.
+- overview of where we are in the project. [Discussion 106](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/discussions/106)
+- Remove all the html pages from public folder in main branch 
+- Remove all the html pages from document branch
+- contribution log updated
+- daily update and communication with the team done.
 
 Time spent : 2 hours 15 minutes.
 
@@ -115,42 +117,41 @@ Time spent : 4 hours 15 min
 -  property-page : made gallery fill size and modified the info to put it in a container [property page](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/97#issuecomment-1763515647)
 -  property-page : created a property- page folder and moved the property-page components in it 
 - testing / integration pipeline research  : [Issue #111](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/111)
+-  daily update to team
 
 Time spent : 45 minutes
 
 ---
 
-06-10-2023
+16-10-2023
 
-I have installed font-awesome 
-modified broker card icons
-Added the fields to the property page as per the database fields
-Creation of the save to favorite button 
+-  installed font-awesome and all free libraries and dependencies
+- modified broker card icons
+- Added the fields to the property page as per the database fields
+- Creation of the save to favorite button 
+-  daily update to team
 
 Time spent : 1 hour
 
 ---
-
 19-10-2023
 
-Create the sysadmin page [Issue #116](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/116)
-Request a  visit button [Issue #117](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/117)
-Installed font awesome
-created the "Add" button for sysadmin page
+- Create the sysadmin page [Issue #116](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/116)
+- Request a  visit button [Issue #117](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/117)
+- Installed font awesome
+- created the "Add" button for sysadmin page
+-  daily update to team
 
 Time spent : 2 hours
 
 ---
-
-
-19-10-2023
+20-10-2023
 
 - Research for grid layout
 - Present component library choices and ask which one we use to team before installing it
 - Sysadmin grid component created - not finished.
 
 ---
-
 21-10-2023
 
 - meeting with team 
@@ -162,6 +163,7 @@ Time spent : 2 hours
 - merge visit button to main branch [Issue #117](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/117)
 - design : map for navigation per user [Issue 51](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/51#issuecomment-1784147882)
 - modified user story 1.3 to remove the accomodation on user type and create an issue to modify it later.[Issue #123](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/123)
+-  daily update to team
 
 Time spent : 4:00 hours
 
@@ -198,7 +200,7 @@ User story 1.4 + description, user acceptance flow, acceptance criteria and task
 - Discussion 130 created with all users stories task breakdown issues listed.  [Discussion 130](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/discussions/130) created with all task breakdown issues listed. 
 - Sprint 3 backlog excel sheet added to the Readme and to Folder SPRINT#3
 - added email js install to readme installation section 
-	
+-  daily update to team
 
 Time spent : 5:30 hours
 
@@ -215,13 +217,19 @@ time spent : 3:00
 - created a smoke test for the test [App.Test.js](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/blob/main-branch/src/App.test.js)
 - successfully ran the CI [successfull tests](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/actions/workflows/IntegrationTest_1.js.yml)
 - finished Ci integration with successful tests (issue 111)[https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/111]
+- add acceptance test list to the readme 
+- moved sprint3 backlog to the wiki
+- communicate to team about contribution log
+- create side bar to the wiki
+- sprint2 page to wiki
+- create contribution log page to the wiki
+- linked the wiki to the members contribution page files and linked mine to the wiki page.
 
-2:00
+time spent  : 3:30 hours
 
 ---
 28-10-2023
 
+- finished transcribed my contribution log
 
-
-
-
+time spent : 30 min.
