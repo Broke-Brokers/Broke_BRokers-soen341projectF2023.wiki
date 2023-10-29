@@ -140,4 +140,88 @@ created the "Add" button for sysadmin page
 
 Time spent : 2 hours
 
+---
+
+
+19-10-2023
+
+- Research for grid layout
+- Present component library choices and ask which one we use to team before installing it
+- Sysadmin grid component created - not finished.
+
+---
+
+21-10-2023
+
+- meeting with team 
+- set end of sprint 2 priorities
+	   - design choices 
+	   - last task assignation
+- update team in [discussion #121](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/discussions/121#discussioncomment-7347650)
+- Add database fields to [discussion 108](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/discussions/108)
+- merge visit button to main branch [Issue #117](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/117)
+- design : map for navigation per user [Issue 51](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/51#issuecomment-1784147882)
+- modified user story 1.3 to remove the accomodation on user type and create an issue to modify it later.[Issue #123](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/123)
+
+Time spent : 4:00 hours
+
+---
+
+22-10-2023
+
+- house card component created [Issue #128](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/128)
+- search.js page created[issue #96](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/96)
+- route to search.js created  [issue #96](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/96)
+- task added to [discussion #108](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/discussions/108) 
+- task issue for TASK 1.1.2.1 house component created , description added, task breakdown  and acceptance criteria modified. [#128](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/128)
+- add installation for react image gallery and font awesome to  to readme 
+- + meeting with Isabelle for nomenclature and mockup + git problems and Taylor for merging branch 
+
+Time spent : 4:30 hours
+
+---
+23-10-2023
+
+User story 1.4 + description, user acceptance flow, acceptance criteria and task breakdown. [US- 1.4](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/131)
+
+---
+
+24-10-2023
+- Create task template [templates](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/tree/main-branch/.github/ISSUE_TEMPLATE)
+- Create User story template
+- Create Acceptance test template
+- finish homebuyer 1.4 + tasks 1.4.9 with description, acceptance criteria  [US- 1.4](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/131)
+- finish broker 3.5  + tasks with description and acceptance criteria [US- 3.5](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/142)
+- finished broker 3.1 + tasks with description and acceptance criteria [UA -3.1](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/143)
+- Added all the issues to project so we don't have orphans
+- All Task issues from task breakdown have been created with description + acceptance criteria
+- Discussion 130 created with all users stories task breakdown issues listed.  [Discussion 130](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/discussions/130) created with all task breakdown issues listed. 
+- Sprint 3 backlog excel sheet added to the Readme and to Folder SPRINT#3
+- added email js install to readme installation section 
+	
+
+Time spent : 5:30 hours
+
+---
+26-10-2023
+
+working on CI integration in github actions
+time spent : 3:00
+
+---
+
+27-10-2013
+- added all react dependencies to the test [link to workflow yml file](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/blob/main-branch/.github/workflows/IntegrationTest_1.js.yml)
+- created a smoke test for the test [App.Test.js](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/blob/main-branch/src/App.test.js)
+- successfully ran the CI [successfull tests](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/actions/workflows/IntegrationTest_1.js.yml)
+- finished Ci integration with successful tests (issue 111)[https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/111]
+
+2:00
+
+---
+28-10-2023
+
+
+
+
 
