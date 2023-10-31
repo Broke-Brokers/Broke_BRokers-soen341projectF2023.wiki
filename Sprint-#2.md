@@ -11,7 +11,7 @@
    * [2.3]()
    * [3.2]()
    * [3.3]()
-   * [4.1]()
+   * [4.1](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/206) # 206
 
 # Meeting minutes
 * [Sprint 2 Meeting Minutes](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/tree/main-branch/Sprint%20%232/Meeting%20minutes)
