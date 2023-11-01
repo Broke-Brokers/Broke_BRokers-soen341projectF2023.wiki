@@ -97,3 +97,154 @@ xmlns="http://www.w3.org/TR/REC-html40">
 
 </html>
 
+## Other Sprint 3 tasks
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/eliann/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/eliann/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{background:#B4C6E7;
+	mso-pattern:black none;}
+.xl66
+	{text-decoration:underline;
+	text-underline-style:single;
+	background:#B4C6E7;
+	mso-pattern:black none;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+#160 | US- 3.5 | TASK - 3.5.7 All database links done for   3.5 | 6 | 10/11/2023 | 3.5.2,3.5.4,3.5.5,3.5.6 | As a development team I want to link all   the database requests of frontent to backend so the proper information is   retrieved. | HIGH | high | Rebecca
+-- | -- | -- | -- | -- | -- | -- | -- | -- | --
+#162 |   | Meeting minutes sprint 3 | 6 | 10/11/2023 |   | As a development team member, I want to log the meeting   minutes discussions and decisions items to github so that we can keep track   of them | HIGH | low | Isabelle
+#163 |   | Sprint backlog sprint 4 | 6 | 10/11/2023 |   | As members of the development team, we want to create te   sprint 4 backlog so we know the features and tasks that we will have to do in   sprint #4 | HIGH | low | Dominique
+
+
+
+</body>
+
+</html>
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/eliann/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/eliann/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{background:#B4C6E7;
+	mso-pattern:black none;}
+.xl66
+	{text-decoration:underline;
+	text-underline-style:single;
+	background:#B4C6E7;
+	mso-pattern:black none;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+#160 | US- 3.5 | TASK - 3.5.7 All database links done for   3.5 | 6 | 10/11/2023 | 3.5.2,3.5.4,3.5.5,3.5.6 | As a development team I want to link all   the database requests of frontent to backend so the proper information is   retrieved. | HIGH | high | Rebecca
+-- | -- | -- | -- | -- | -- | -- | -- | -- | --
+#162 |   | Meeting minutes sprint 3 | 6 | 10/11/2023 |   | As a development team member, I want to log the meeting   minutes discussions and decisions items to github so that we can keep track   of them | HIGH | low | Isabelle
+#163 |   | Sprint backlog sprint 4 | 6 | 10/11/2023 |   | As members of the development team, we want to create te   sprint 4 backlog so we know the features and tasks that we will have to do in   sprint #4 | HIGH | low | Dominique
+#208 |   | Write Sprint 3 acceptance test and add them to discussion 130 | 4 | 10/11/2023 |   | As members of the development team, we want to write acceptance tests for the sprint 3 features so we can test them and mark them done | HIGH | low | Broke Brokers
+
+
+</body>
+
+</html>
