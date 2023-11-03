@@ -1,0 +1,1 @@
+[Meetings Minuutes](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/tree/main-branch/Sprint%20%233/Meeting%20minutes)
