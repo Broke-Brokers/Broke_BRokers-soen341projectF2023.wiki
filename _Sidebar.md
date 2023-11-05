@@ -4,4 +4,5 @@
  - [Contribution logs](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/wiki/Contribution-logs-TEAM)
 
 [SPRINT 3](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/wiki/Sprint-3-backlog)
+
 [Meetings Minutes](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/wiki/Sprint-3-%E2%80%90-Meetings-minutes)
