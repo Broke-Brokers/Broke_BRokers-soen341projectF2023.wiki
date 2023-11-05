@@ -6,13 +6,13 @@
 #### 3.1 
 #### 3.5
 
-##3 3. Add Unit tests for each new class/file developed during this Sprint.
+### 3. Add Unit tests for each new class/file developed during this Sprint.
 
 ### 4. Plan for the next sprint the same way that you did for Sprint 2. 
 
 #### Sprint 4 backlog 
 
-### 5. Meeting minutes
+### 5. [Meeting minutes](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/tree/main-branch/Sprint%20%233/Meeting%20minutes)
 
 ### 6. Contribution logs
 
