@@ -8,6 +8,7 @@
 
 ### 3. Add Unit tests for each new class/file developed during this Sprint.
 [Successfully done for 3 components](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/225)
+[Knowledge transfer to the team see: Snapshot section](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/discussions/172)
 
 ### 4. Plan for the next sprint the same way that you did for Sprint 2. 
 
