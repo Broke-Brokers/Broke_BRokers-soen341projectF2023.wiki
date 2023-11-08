@@ -7,5 +7,5 @@
 - [SPRINT 3 Backlog](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/wiki/Sprint-3-backlog)
 - [Meeting Minutes](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/tree/main-branch/Sprint%20%233/Meeting%20minutes)
 
-- [SPRINT 4 ](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/wiki/Sprint-4)
+[SPRINT 4 ](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/wiki/Sprint-4)
 - [SPRINT 4 Backlog](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/wiki/Sprint-4-backlog)
