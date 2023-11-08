@@ -6,7 +6,7 @@
 [SPRINT 3](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/wiki/Sprint-3)
 - [SPRINT 3 Backlog](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/wiki/Sprint-3-backlog)
 - [Meeting Minutes](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/tree/main-branch/Sprint%20%233/Meeting%20minutes)
-- [Contribution logs](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/wiki/Contribution-logs-TEAM-Sprint-3)
+- [Contribution logs](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/wiki/Contribution-logs-TEAM-%E2%80%90-sprint-3)
 
 
 [SPRINT 4 ](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/wiki/Sprint-4)
