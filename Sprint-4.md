@@ -1,1 +1,1 @@
-tbc
+[Sprint 4 discussion](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/discussions/253)
