@@ -1,4 +1,6 @@
 ## SPRINT 3
+[Sprint 3 discussion:](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/discussions/130)
+
 ### 1. Develop and implement each feature
 ### 2. Acceptance tests
 
