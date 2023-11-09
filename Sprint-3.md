@@ -5,6 +5,8 @@
 ### 2. Acceptance tests
 
 #### 1.4 
+[AT - 3.1](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/283)
+[AT - 3.2](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/283)
 #### 3.1 
 #### 3.5
 
