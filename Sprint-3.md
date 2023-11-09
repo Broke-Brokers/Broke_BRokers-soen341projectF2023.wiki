@@ -6,7 +6,7 @@
 
 #### 1.4 
 - [AT- 1.4-1](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/283)
-- [AT- 1.4-2(https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/283)
+- [AT- 1.4-2](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/283)
 #### 3.1 
 - [AT- 3.1](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/287)
 - [AT- 3.1.2](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/289)
