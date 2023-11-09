@@ -14,7 +14,7 @@
 
 ### 4. Plan for the next sprint the same way that you did for Sprint 2. 
 
-#### Sprint 4 backlog 
+#### [Sprint 4 backlog](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/wiki/Sprint-4-backlog)
 
 ### 5. [Meeting minutes](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/tree/main-branch/Sprint%20%233/Meeting%20minutes)
 
