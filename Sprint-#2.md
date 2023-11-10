@@ -6,11 +6,6 @@
 * setup + we had successful tests: https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/actions/workflows/IntegrationTest_1.js.yml
 # Acceptance Tests:  
    * [1.1](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/125) #125
-   * [1.3]()
-   * [2.1]()
-   * [2.3]()
-   * [3.2]()
-   * [3.3]()
    * [4.1](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/206) # 206
 
 # Meeting minutes
