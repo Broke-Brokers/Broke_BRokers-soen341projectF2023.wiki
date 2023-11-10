@@ -233,3 +233,146 @@ time spent  : 3:30 hours
 - finished transcribed my contribution log
 
 time spent : 30 min.
+
+
+# Sprint 3
+
+31-10-2023
+
+Tried to track progress in github against backlog -- searched github for comments and updates
+[Meeting request](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/207)
+wrote conversation [Testing](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/discussions/172) to do knowledge transfer about testing 
+
+Time spent   2:00 h
+
+---
+
+01-11-2023
+
+added task to write acceptance test [#208](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/208)
+added metting minutes and backlog to [discussion 130](hhttps://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/discussions/130) and to project backlog
+communication with the team about issue  #207 and discussion #172. Waiting on reply.
+Testing of Taylor's branch 
+Update with team about missing databases
+databases right now are :
+React + firebase training
+Search for broker page created , route added to react router
+Search for broker gallery started.
+
+Time spent : 2:35 h
+
+---
+
+-----
+02-11-2023
+
+created issue #212 about bug for githack
+modify acceptance flow to match decisions in issue [#72](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/207
+)
+added firebase to technology used in readme
+meeting with team 2 hours clearing up sprint 2 and sprint 3 1.4 assignments.
+fixed handling of propertyPage empty brokerList
+fixed propertyPage link in Home_card for search for property gallery
+Added the request a visit form to the button in two ways and offered the team the two choices 
+Added react component request a visit to the button via pop up or via link to the page. 
+
+time spent : 5 hours + 2 hours lab 
+
+---
+
+04-11-2023
+
+Review brokers user story + 3.3 and 3.5 
+meeting with isabelle about design and user flow
+install for cookie for usertype default is 0
+created branch for navigation perUsertype
+Research on conditional rendering of react components
+added cookie to integration test
+added cookie js to react install readme 
+
+Time spent :3:00 
+
+---
+05-11-2023
+
+[#220 Navbar per userType](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/220)
+Created Navbar for broker [3.1.2]
+Created Navbar for Sysadmin
+Created Navbar for Guest
+Created Navbar for Homebuyer/Renter
+Navbar added to App.js and shows on userType value of Cookie
+[#133](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/133)
+Create Search for broker page
+Create Search for broker page route in router Dom
+Update backlog with new task assignation after group meeting
+Update the wiki for sprint 3
+All manual unit tests successfull and screenshot made in the issues
+Merged to main branch
+
+Time spent 2:20h
+
+---
+
+06-11-2023
+
+Help Isabelle with brokers card link to database 
+Test snapshots and unit 
+Try to make first snapshot unit test
+try to fix live demo website
+
+Time spent : 3:00 h
+
+---
+
+07-11-2023
+
+update team on unit test in discussion #172
+created gh-page branch to stage react app for demo and testing. -- still not working 
+Unit test working and implemented for search for broker gallery
+Unit test working and implemented for search forproperty page
+Created video tutorial for snapshot test for the Team
+Sprint 4 backlog started
+Created user story for 1.5 
+User story 1.6 started - design decisions still not clear
+Created the wiki pages for the sprint 4 
+Created wiki page for contribution log for sprint 3
+Created discussion #253 for high  issues and tracking for sprint 4.
+
+3:30
+
+---
+
+8-11-2023
+
+Follow up on progress with team
+Asking team for updates on task
+Ask team to comment their updates directly in the tasks - made reference to the tasks in the [discussion #130](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/discussions/130#discussioncomment-7506443)comment.
+Added unit test for Guest navbar component
+Added unit test for Homebuyer/Renter navbar component
+Added unit test for Broker navbar component
+Added unit test for Sysadmin navbar component
+I had to add error handling on all of them so the snapshots worked.
+set up Unit test snapshot for Offer form 
+add "Make an offer on this house" button in property page that links to offer form #146
+re-add link from search page to property page
+
+Time spent 2:20 h
+
+---
+
+09-11-2023
+
+Live demo deployment 45 min
+Research on how to implement the distance to interest feature
+Finish User story 1.6 with what I found from my reserachs
+Project backlog 4 finished
+Project backlog tasks all created with user stories and acceptance criteria 
+Sprint 4 backlog added to wiki 
+Sprint 4 backlog added to discussion #254
+Contribution log updated
+
+Time spent : 4:00 h
+
+
+
+
