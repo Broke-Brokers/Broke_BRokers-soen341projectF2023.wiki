@@ -24,7 +24,7 @@
 
 ### 5. [Meeting minutes](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/tree/main-branch/Sprint%20%233/Meeting%20minutes)
 
-### 6. Contribution logs
+### 6. [Contribution logs](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/wiki/Contribution-logs-TEAM-%E2%80%90-sprint-3)
 
 ### 7. Evaluate your peers on their Initiative and leadership during the sprint by filling out a form for each of them
 
