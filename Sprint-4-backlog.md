@@ -42,18 +42,18 @@ xmlns="http://www.w3.org/TR/REC-html40">
 
 
 
-#254 | US-1 | US- 1.5 Mortgage calculator | 30 | 22/11/2023 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-#16 | US-1 | US 1.6 Distance to Interest calculator | 51 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-#270 | US - 1.6 | TASK - 1.6.1 Mockup for distance to interest calculator | 3 | 22/11/2023 |   | As a development team, I want to follow a mockup of the   distance to interest calculator sectionsso that I can follow the design   choices made . | MEDIUM | low | Isabelle |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-#271 | US - 1.6 | TASK - 1.6.2 Interest database created with   interestName,HomebuyerID, Latitude and Longitude fields | 4 | 22/11/2023 |   | As a development team, I want the five interest fields added   to the interest database so that I can use them in the distance to interest   calculator | HIGH | medium | Isabelle |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-#274 | US - 1.6 | TASK - 1.6.3 My interest section in Homebuyer profile page | 8 | 22/11/2023 | 1.6.2,1.6.1 | As a homebuyer I want to have a "my interest"   section in my profile so that I can add my five location of interest | HIGH | medium | Taylor |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-#293 |   | TASK - 1.6.4 My interest table | 6 | 22/11/2023 | 1.6.3 | As   a homebuyer I want to see a table displaying my 5 interests so that I can   make sure these are the interests I want the distance to interest calculator   to use. | Taylor |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-#294 |   | TASK  - 1.6.5   ChangeAdressToLatLong function | 10 | 22/11/2023 |   | As   a development team I want a function that takes the input address and changes   it to a set of latidude and longitude so that I can store them as such in the   interest database. | Dominique |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-#272 | US - 1.6 | TASK - 1.6.6 FORM to change my interests in profile page | 6 | 22/11/2023 | 1.6.3 | As a homebuyer, I want to be able to change or add my five   location of interest so that they can be used in the distance to interest   calculator on the property page | MEDIUM | high | Rebecca |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-#273 | US - 1.6 | TASK - 1.6.7 Distance to my interest section on property page | 10 | 22/11/2023 | 1.6.1,1.6.2,1.6.4 | As a homebuyer I want to have a Distance to my interest   seciton on the perpety page So that I can see the distance there is between   my interests and the property i'm viewing | HIGH | medium | Taylor & Junior |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-#275 | US - 1.6 | TASK - 1.6.8 Snapshot tests done for profile page interest   section | 2 | 22/11/2023 | 1.6.5 | As a development team I want to make a snapshot of the new   component so that I can perform pre commit unit tests against that snapshot | LOW | low | Dominique |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-#276 | US - 1.6 | TASK - 1.6.9 Snapshot tests done for property page distance to   interest section | 2 | 22/11/2023 | 1.6.6 | As a development team I want to make a snapshot of the new   component so that I can perform pre commit unit tests against that snapshot | LOW | low | Dominique |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+Issue #   from your repository. | From top user story | User story/Task title | Story points associated to a   US/task | Due date | Dependencies | Task description | Priority (low, medium, high) | Risk (low, medium, high) | Responsible
+-- | -- | -- | -- | -- | -- | -- | -- | -- | --
+#16 | US-1 | US 1.6 Distance to Interest calculator | 51 |   |   |   |   |   |  
+#270 | US - 1.6 | TASK - 1.6.1 Mockup for distance to interest calculator | 3 | 22/11/2023 |   | As a development team, I want to follow a mockup of the   distance to interest calculator sectionsso that I can follow the design   choices made . | MEDIUM | low | Isabelle
+#271 | US - 1.6 | TASK - 1.6.2 Interest database created with   interestName,HomebuyerID, Latitude and Longitude fields | 4 | 22/11/2023 |   | As a development team, I want the five interest fields added   to the interest database so that I can use them in the distance to interest   calculator | HIGH | medium | Isabelle
+#274 | US - 1.6 | TASK - 1.6.3 My interest section in Homebuyer profile page | 8 | 22/11/2023 | 1.6.2,1.6.1 | As a homebuyer I want to have a "my interest"   section in my profile so that I can add my five location of interest | HIGH | medium | Taylor
+#293 |   | TASK - 1.6.4 My interest table | 6 | 22/11/2023 | 1.6.3 | As   a homebuyer I want to see a table displaying my 5 interests so that I can   make sure these are the interests I want the distance to interest calculator   to use. | Taylor
+#294 |   | TASK  - 1.6.5   ChangeAdressToLatLong function | 10 | 22/11/2023 |   | As   a development team I want a function that takes the input address and changes   it to a set of latidude and longitude so that I can store them as such in the   interest database. | Dominique
+#272 | US - 1.6 | TASK - 1.6.6 FORM to change my interests in profile page | 6 | 22/11/2023 | 1.6.3 | As a homebuyer, I want to be able to change or add my five   location of interest so that they can be used in the distance to interest   calculator on the property page | MEDIUM | high | Rebecca
+#273 | US - 1.6 | TASK - 1.6.7 Distance to my interest section on property page | 10 | 22/11/2023 | 1.6.1,1.6.2,1.6.4 | As a homebuyer I want to have a Distance to my interest   seciton on the perpety page So that I can see the distance there is between   my interests and the property i'm viewing | HIGH | medium | Taylor & Junior
+#275 | US - 1.6 | TASK - 1.6.8 Snapshot tests done for profile page interest   section | 2 | 22/11/2023 | 1.6.5 | As a development team I want to make a snapshot of the new   component so that I can perform pre commit unit tests against that snapshot | LOW | low | Dominique
+#276 | US - 1.6 | TASK - 1.6.9 Snapshot tests done for property page distance to   interest section | 2 | 22/11/2023 | 1.6.6 | As a development team I want to make a snapshot of the new   component so that I can perform pre commit unit tests against that snapshot | LOW | low | Dominique
 
 
 
@@ -61,3 +61,26 @@ xmlns="http://www.w3.org/TR/REC-html40">
 
 </html>
 
+
+## Other Tasks 
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+Issue #   from your repository. | From top user story | User story/Task title | Story points associated to a   US/task | Due date | Dependencies | Task description | Priority (low, medium, high) | Risk (low, medium, high) | Responsible
+-- | -- | -- | -- | -- | -- | -- | -- | -- | --
+#295 |   | AT  for both features | 4 | 22/11/2023 |   | As a development team i want to write the acceptance tests so   that I can consider my features implemented | HIGH | low | Rebecca
+#296 |   | Meeting minutes sprint 4 | 6 | 22/11/2023 |   | As a development team member, I want to log the meeting   minutes discussions and decisions items to github so that we can keep track   of them | HIGH | low | Isabelle
+
+
+
+</body>
+
+</html>
