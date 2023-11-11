@@ -29,7 +29,7 @@
 ### 7. Evaluate your peers on their Initiative and leadership during the sprint by filling out a form for each of them
 
 ### 8. Tasks performed 
-[Sprint 3] (https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/discussions/130)
-[Enhancement sprint 2] (https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/discussions/108)
+[Sprint 3](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/discussions/130)
+[Enhancement sprint 2](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/discussions/108)
 
 [SPRINT 3 Backlog](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/wiki/Sprint-3-backlog)
