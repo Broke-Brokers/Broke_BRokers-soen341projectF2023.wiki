@@ -1,6 +1,8 @@
 # Sprint 4
-[Project backlog](https://1drv.ms/x/s!ApEs5uhugF8kjJ0pg8GMqhYHiWFI6w?e=dje0Ep)
-[Sprint 4 discussion](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/discussions/253)
+
+* [Project backlog](https://1drv.ms/x/s!ApEs5uhugF8kjJ0pg8GMqhYHiWFI6w?e=dje0Ep)
+* [Sprint 4 discussion](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/discussions/253)
+
 ### 1. Develop and implement each feature
 ### 2. Acceptance tests
  In this delivery, all user stories must have their corresponding acceptance tests.
