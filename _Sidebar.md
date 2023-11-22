@@ -11,3 +11,6 @@
 
 [SPRINT 4 ](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/wiki/Sprint-4)
 - [SPRINT 4 Backlog](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/wiki/Sprint-4-backlog)
+- [Meeting Minutes](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/254)
+- [Contribution logs](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/254)
+
