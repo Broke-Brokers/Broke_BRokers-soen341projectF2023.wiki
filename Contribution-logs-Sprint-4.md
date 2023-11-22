@@ -1,0 +1,5 @@
+## [Rebecca Elusme](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/blob/main-branch/Sprint%20%234/Contributions%20logs/Sprint4_Rebecca_Elusme_contribution) 
+## [Taylor Mervil](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/blob/main-branch/Sprint%20%234/Contributions%20logs/Sprint4_Djimens_Taylor_Mervil_ContributionLog)
+## [Isabelle Charles](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/blob/main-branch/Sprint%20%234/Contributions%20logs/Sprint4_IsabelleCharles_ContributionLog)
+## [Peumi Junior](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/blob/main-branch/Sprint%20%234/Contributions%20logs/Sprint4_PeumiJunior_ContributionLog)
+## [Dominique Proulx](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/wiki/Contributions-logs-%E2%80%90--Dominique-Proulx)
