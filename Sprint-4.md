@@ -4,7 +4,7 @@
 * [Sprint 4 discussion](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/discussions/253)
 
 ### 1. Develop and implement each feature
-### 2. Acceptance tests
+### 2. [Acceptance tests](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/295)
  In this delivery, all user stories must have their corresponding acceptance tests.
 Offer management :
 Mortage calculator: 
