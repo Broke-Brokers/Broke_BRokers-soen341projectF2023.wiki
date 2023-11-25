@@ -374,5 +374,68 @@ Time spent 2:20 h
 Time spent : 4:00 h
 
 
+# Sprint 4
+
+14-11-2023
+
+started Debugging search for broker grid with new firebase database.
+
+Time spent : 2:00h
+
+---
+
+15-11-2023
+
+* The mortgage calculator component is added to the property page.
+* CSS for the mortgage calculator created and CSS for the container and button added
+* Function calculateMortgage has been created but does not do anything for now
+* Button has been created and calls the function on click
+ merge request created for first addition
+*removing gh pages 
+*starting over for deployment
+*creating new branch to start over dpeloyment 
+*created gh-branch 
+*modified index.js
 
 
+Time spent : 3:00h
+
+---
+
+16-11-2023
+
+*automatic code analysis setup
+*fixing issues that were incorporated after force merge
+
+
+Time spent : 4:00h
+
+---
+21-11-2023
+
+* Cleaned up the project backlog and up to date with sprint 4 information 
+* made the wiki page with links for sprint 4 sprint and final release + project presentation
+* created meeting minutes and contribution log pages and folders
+* Created task for peer evaluation #313
+* Create task for presentation #314uploaded document for online collaboration
+* Create task for group project report #317 - uploaded document for online collaboration
+* Created task for code review #316
+* Added the new tasks to the sprint #4 discussion
+* Updated team in sprint 4 discussion
+
+Time spent : 2:00h.
+
+--- 
+
+25-11-2023
+
+* [Fixed bug where whole search for brokers page was removed] (https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/318)
+* Fixed the div and css so the search bar is not in the middle of the broke card results..
+* Fixed the bug where the information from database was not showing up on broker card : it was due to changes in the database field. Names of fields were changed. 
+* [Created the snapshot for the mortage calculator component](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/269)
+* Updated the other snapshots   
+* Reorganised the repo and cleaned up unusued yml files.
+* Removed css selector that was causing a sonarCloud error in sonarCloud scan
+* Updated contribution log
+
+Time spent : 3:00 h
