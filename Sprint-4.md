@@ -3,7 +3,7 @@
 * [Project backlog](https://1drv.ms/x/s!ApEs5uhugF8kjJ0pg8GMqhYHiWFI6w?e=dje0Ep)
 * [Sprint 4 discussion](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/discussions/253)
 
-### 1. Develop and implement each feature
+### 1. [Develop and implement each feature](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/254)
 ### 2. [Acceptance tests](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/295)
  In this delivery, all user stories must have their corresponding acceptance tests.
 Offer management :
