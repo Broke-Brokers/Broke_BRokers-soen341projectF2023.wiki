@@ -1,5 +1,7 @@
 [Home](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/wiki)
 
+[Project Backlog](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/wiki/Project-Backlog)
+
 [SPRINT 2](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/wiki/Sprint-%232)
  - [Contribution logs](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/wiki/Contribution-logs-TEAM)
 
