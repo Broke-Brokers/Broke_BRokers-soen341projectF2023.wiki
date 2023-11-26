@@ -439,3 +439,19 @@ Time spent : 2:00h.
 * Updated contribution log
 
 Time spent : 3:00 h
+
+---
+
+26-11-2023
+
+* Calculate story points and project report
+* answer all testing questions in project report
+* burndown chart for project powerpoint
+* Assign all tasks to project because some are orphans. 
+* Fix the status of tasks that were not updated to be able to generate reports.
+* create graph from Github insights as burndown chart
+* Added commits over time and comits screenshots to powerpoint
+* add sonarCloud report , 10 screenshots of issues and commented on all 10 of them.
+
+Time spent : 3:00H
+
