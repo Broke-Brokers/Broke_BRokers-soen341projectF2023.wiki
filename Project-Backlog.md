@@ -1,6 +1,7 @@
 # Broke Brokers Project Backlog
 
-# [LATEST VERSION IS HERE :] (https://onedrive.live.com/view.aspx?resid=245F806EE8E62C91%21200361&authkey=!AIPBjKoWB4lhSOs)
+# LATEST VERSION IS HERE :
+[Project backlog](https://onedrive.live.com/view.aspx?resid=245F806EE8E62C91%21200361&authkey=!AIPBjKoWB4lhSOs)
 
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
@@ -11,6 +12,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 
 
 <body link="#0563C1" vlink="#954F72">
+# THESE ARE OLD VERSIONS
 
 ***
 ## Sprint #1
