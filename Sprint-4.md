@@ -22,7 +22,9 @@ Mortage calculator:
 
 ### 8. [Github reorganisation](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/315)
 
-### 9. Perform code analysis with the help of a tool [Has been set up using sonarCloud](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/316)
+### 9.Perform code analysis with the help of a tool [Has been set up using sonarCloud](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/307)
+
+### 10 . Perform code review on the new features implemented in this sprint by at least one team member (not the author)[Code review issue](https://github.com/Broke-Brokers/Broke_BRokers-soen341projectF2023/issues/316)
  
 
 
